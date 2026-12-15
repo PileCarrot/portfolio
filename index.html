@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>任恬静 · 设计档案馆</title>
+<meta name="description" content="Tianjing Ren · Design engineering portfolio, London. An interactive cabinet of physical prototypes and digital experiments.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f49629' d='M2 3h8v26H2zM13 3h7v26h-7zM21 4l7-1 4 25-7 1z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="rail">
+ <div class="terminal">
+   <div class="bezel">
+   <button class="crt" id="top">
+    <span class="who"><strong id="name"></strong><span id="roman"></span></span>
+    <span class="identity"><span id="role"></span><span id="school"></span></span>
+    <span class="clock"><span><i class="led"></i><span id="place"></span></span><time></time></span>
+   </button>
+  </div>
+  <div class="dials">
+   <button id="theme" class="dial"><span class="glyph">
+   <svg class="sun" viewBox="0 0 24 24"><path d="M20.8 14.2A9 9 0 0 1 9.8 3.1a9 9 0 1 0 11 11.1Z"/></svg> / <svg class="moon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2M12 20v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></span></button>
+   <button id="lang" class="dial"></button>
+   <button id="sound" aria-pressed="false" class="dial"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="mute" d="m16 10 5 5m0-5-5 5"/><path class="play" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+
+  </div>
+ </div>
+ <nav id="drawers"></nav>
+</aside>
+<main id="wall" tabindex="0">
+ <div class="collection" id="collection"></div>
+ <div class="folios" id="folios"></div>
+ <div class="studies" id="studies"></div>
+ <button id="return"><i class="led"></i><span></span><b>TR–00</b></button>
+</main>
+<dialog id="sheet" aria-labelledby="heading">
+ <button id="close" class="dial"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+ <div id="contents">
+ <div id="stage"><div id="plinth"><img id="still" alt=""><div id="viewer"></div></div><button id="spin"></button><span id="help"></span></div>
+ <article><div id="label"></div><h2 id="heading"></h2><div id="notes"></div><div id="plates"></div><div id="actions"></div></article>
+ </div>
+</dialog>
+<dialog id="book" aria-labelledby="legend">
+ <div id="tools"><button id="previous">←</button><strong id="legend"></strong><button id="next">→</button><button id="zoom">＋</button><button id="done">×</button></div>
+ <div id="spread"><img id="folioImage" alt=""></div>
+</dialog>
+<script src="assets.js"></script>
+<script src="vendor/archive-viewer.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+<!-- The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+ -->
+</body></html>
